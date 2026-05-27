@@ -1,0 +1,5 @@
+1001,Smith,John,Computer Science,3.5
+1002,Pollard,Amy,Chemistry,3.8
+1003,Lee,Kevin,Math,3.2
+1004,Johnson,Sarah,Chemistry,3.6
+1005,Pollard,Tom,Biology,3.1
